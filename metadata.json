@@ -1,0 +1,6 @@
+{
+  "name": "Kavach: Digital Arrest Panic Shield",
+  "description": "A calm, high-contrast panic shield helping elderly parents and families in India recognize and stop fake Police, CBI, Customs, and RBI digital arrest scam calls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
